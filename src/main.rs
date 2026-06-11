@@ -121,10 +121,4 @@ fn core_bar_style(theme: &Theme, usage: f64) -> progress_bar::Style {
     } else {
         danger(theme)
     }
-
-    // progress_bar::Style {
-    //     background: Background::Color(Color::from_rgb(0.2, 0.2, 0.2)),
-    //     bar: Background::Color(color),
-    //     border: Border::default(),
-    // }
 }
