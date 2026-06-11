@@ -2,6 +2,8 @@
 
 A system monitor that displays real-time CPU usage (total and per-core) using Rust, the Iced GUI framework, and Linux procfs.
 
+![sample image](./assets/images/image.png)
+
 ## How It Works
 
 ### Iced Framework
